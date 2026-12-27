@@ -1,0 +1,53 @@
+System: PGM
+Driver: abro-pgm-igs023
+RomName: kov115
+Game: Knights of Valour / Sangoku Senki (ver. 115)
+Parent: kov
+
+[MAIN]
+kov115/p0600.115,0,400000,527a2924,0
+
+[System]
+ProgramOrder: raw
+RegionDefault: 5
+CloneOnly: 1
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+System: PGM
+Driver: abro-pgm-igs023
+RomName: kov114
+Game: Knights of Valour / Sangoku Senki (ver. 114, Hong Kong)
+Parent: kov
+
+[MAIN]
+kov114/sav114_u4.u4,1,80000,4db3d4d3,0
+kov114/sav114_u7.u7,0,80000,b8d12b0c,0
+kov114/sav114_u5.u5,100001,80000,9e586dab,0
+kov114/sav114_u8.u8,100000,80000,ab129997,0
+kov114/sav114_u10.u10,200000,80000,8f84ecfd,0
+
+[System]
+ProgramOrder: pgm-byte-lanes
+RegionDefault: 4
+CloneOnly: 1
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+System: PGM
+Driver: abro-pgm-igs023
+RomName: kov111
+Game: Knights of Valour / Sangoku Senki (ver. 111, Japanese Board)
+Parent: kov
+
+[MAIN]
+kov111/sav111_u4.u4,1,80000,ae2f1b4e,0
+kov111/sav111_u7.u7,0,80000,95eedf0e,0
+kov111/sav111_u5.u5,100001,80000,5fdd4aa8,0
+kov111/sav111_u8.u8,100000,80000,003cbf49,0
+kov111/sav111_u10.u10,200000,80000,d5536107,0
+
+[System]
+ProgramOrder: pgm-byte-lanes
+RegionDefault: 2
+CloneOnly: 1

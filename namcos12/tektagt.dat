@@ -1,0 +1,184 @@
+System: NAMCOS12
+Driver: abro-namcos12-substrate
+RomName: tektagtc1a
+Game: Tekken Tag Tournament (World, TEG2/VER.C1, set 2)
+Parent: tektagt
+
+[Program]
+tektagtc1a/teg2ver_c1.2e,0,200000,c0800960,0
+tektagtc1a/teg2ver_c1.2j,1,200000,c0476713,0
+
+[Bank]
+tektagtc1a/teg2roml0,0,400000,cf984e85,0
+tektagtc1a/teg2roml00.ic13,2,400000,927723a5,0
+tektagtc1a/teg2romh0,800000,400000,ea088657,0
+tektagtc1a/teg2romh00,800002,400000,a85aa306,0
+tektagtc1a/teg2roml1,1000000,400000,8552f0ef,0
+tektagtc1a/teg2roml10.ic14,1000002,400000,13eb424b,0
+tektagtc1a/teg2romh1,1800000,400000,86eb5abe,0
+tektagtc1a/teg2romh10,1800002,400000,25131a87,0
+tektagtc1a/teg2roml2,2000000,400000,abdfc6ca,0
+tektagtc1a/teg2roml20.ic15,2000002,400000,ed5ec7f7,0
+tektagtc1a/teg2romh2,2800000,400000,8c03b301,0
+tektagtc1a/teg2romh20,2800002,400000,c873c362,0
+tektagtc1a/teg2rf4,3000000,400000,612f6a37,0
+tektagtc1a/teg2rf6,3000002,400000,0c9292ce,0
+
+[C352]
+tektagtc1a/teg2wavel0.ic12,0,400000,1865336f,0
+tektagtc1a/teg2wavel1,400000,400000,f5ab70e6,0
+tektagtc1a/teg2waveh0,800000,400000,bc0325bf,0
+tektagtc1a/teg2waveh1,c00000,400000,6c654921,0
+
+[System]
+CloneOnly: 1
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+System: NAMCOS12
+Driver: abro-namcos12-substrate
+RomName: tektagtub
+Game: Tekken Tag Tournament (US, TEG3/VER.B)
+Parent: tektagt
+
+[Program]
+tektagtub/teg3verb.2l,0,200000,97df2855,0
+tektagtub/teg3verb.2p,1,200000,1dbe7591,0
+
+[System]
+CloneOnly: 1
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+System: NAMCOS12
+Driver: abro-namcos12-substrate
+RomName: tektagtuc1
+Game: Tekken Tag Tournament (US, TEG3/VER.C1)
+Parent: tektagt
+
+[Program]
+tektagtuc1/teg3verc1.2l,0,200000,1efb7b85,0
+tektagtuc1/teg3verc1.2p,1,200000,7caef9b2,0
+
+[System]
+CloneOnly: 1
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+System: NAMCOS12
+Driver: abro-namcos12-substrate
+RomName: tektagtjc1
+Game: Tekken Tag Tournament (Japan, TEG1/VER.C1)
+Parent: tektagt
+
+[Program]
+tektagtjc1/teg1verc1.2e,0,200000,adbdfc2e,0
+tektagtjc1/teg1verc1.2j,1,200000,2fa33418,0
+
+[System]
+CloneOnly: 1
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+System: NAMCOS12
+Driver: abro-namcos12-substrate
+RomName: soulclbrab
+Game: Soul Calibur (Asia, SOC14/VER.B)
+Parent: soulclbr
+
+[Program]
+soulclbrab/soc14verb.2l,0,200000,6af5c5f6,0
+soulclbrab/soc14verb.2p,1,200000,23e7a4c4,0
+
+[System]
+CloneOnly: 1
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+System: NAMCOS12
+Driver: abro-namcos12-substrate
+RomName: soulclbrac
+Game: Soul Calibur (Asia, SOC14/VER.C)
+Parent: soulclbr
+
+[Program]
+soulclbrac/soc14verc.2e,0,200000,c40e9614,0
+soulclbrac/soc14verc.2j,1,200000,80c41446,0
+
+[System]
+CloneOnly: 1
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+System: NAMCOS12
+Driver: abro-namcos12-substrate
+RomName: soulclbrja2
+Game: Soul Calibur (Japan, SOC11/VER.A2)
+Parent: soulclbr
+
+[Program]
+soulclbrja2/soc1vera.2l,0,200000,37e0a203,0
+soulclbrja2/soc1vera.2p,1,200000,7cd87a35,0
+
+[System]
+CloneOnly: 1
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+System: NAMCOS12
+Driver: abro-namcos12-substrate
+RomName: soulclbrjb
+Game: Soul Calibur (Japan, SOC11/VER.B)
+Parent: soulclbr
+
+[Program]
+soulclbrjb/soc11verb.2e,0,200000,9660d996,0
+soulclbrjb/soc11verb.2j,1,200000,49939880,0
+
+[System]
+CloneOnly: 1
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+System: NAMCOS12
+Driver: abro-namcos12-substrate
+RomName: soulclbrjc
+Game: Soul Calibur (Japan, SOC11/VER.C)
+Parent: soulclbr
+
+[Program]
+soulclbrjc/soc11verc.2l,0,200000,f5e3679c,0
+soulclbrjc/soc11verc.2p,1,200000,7537719c,0
+
+[System]
+CloneOnly: 1
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+System: NAMCOS12
+Driver: abro-namcos12-substrate
+RomName: soulclbrub
+Game: Soul Calibur (US, SOC13/VER.B)
+Parent: soulclbr
+
+[Program]
+soulclbrub/soc13verb.2e,0,200000,ad7cfb1e,0
+soulclbrub/soc13verb.2j,1,200000,7449c045,0
+
+[System]
+CloneOnly: 1
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+System: NAMCOS12
+Driver: abro-namcos12-substrate
+RomName: soulclbruc
+Game: Soul Calibur (US, SOC13/VER.C)
+Parent: soulclbr
+
+[Program]
+soulclbruc/soc13verc.2l,0,200000,4ba962fb,0
+soulclbruc/soc13verc.2p,1,200000,140c40de,0
+
+[System]
+CloneOnly: 1

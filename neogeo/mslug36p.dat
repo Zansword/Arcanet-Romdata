@@ -1,0 +1,62 @@
+System: NEO
+Driver: abro-neogeo
+RomName: mslug36p
+Game: Metal Slug 3 (6 Player)
+Parent: mslug3
+
+[Program]
+256-ph1.p1,0,100000,c65b6eda,0
+256-ph2.sp2,100000,400000,1f3d8ce8,0
+256-p3.p3,500000,100000,376c6d5f,0
+
+[6PFX]
+256-hud.s1,0,20000,8243c882,0
+
+[6PD0]
+256-six.bin,0,2000,21dc2468,0
+
+[System]
+ProgramOrder: swap16
+Protection: MS36
+CloneOnly: 1
+
+System: NEO
+Driver: abro-neogeo
+RomName: mslug5mg
+Game: Metal Slug 5 (Devil Enemy Remix, Hack)
+Parent: mslug5
+
+[Program]
+268-p1mg.p1,0,600000,1fc7de70,0
+
+[Text]
+268-s1d.s1,0,20000,64952683,0
+
+[Graphics]
+268-c1d.c1,0,800000,e8239365,0
+268-c2d.c2,1,800000,89b21d4c,0
+268-c3d.c3,2,800000,3cda13a0,0
+268-c4d.c4,3,800000,9c00160d,0
+268-c5d.c5,4,800000,38754256,0
+268-c6d.c6,5,800000,59d33e9c,0
+268-c7d.c7,6,800000,c9f8c357,0
+268-c8d.c8,7,800000,fafc3eb9,0
+
+[M1CR]
+268-m1d.m1,0,20000,346d4a30,0
+
+[AUDP]
+268-m1d.m1,0,20000,346d4a30,0
+
+[VROM]
+268-v1d.v1,0,800000,7ff6ca47,0
+268-v2d.v2,800000,800000,696cce3b,0
+
+[ADPA]
+268-v1d.v1,0,800000,7ff6ca47,0
+268-v2d.v2,800000,800000,696cce3b,0
+
+[System]
+ProgramOrder: swap16
+CloneOnly: 1
+Status: metadata-only
